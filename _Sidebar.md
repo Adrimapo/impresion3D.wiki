@@ -1,4 +1,4 @@
-# (Home)[https://github.com/madinabeip/Mecatronica-2023-2024/wiki] 
+# [Home](https://github.com/madinabeip/Mecatronica-2023-2024/wiki)
 
 ## Wiki
 * [First post: 20-09-2023](https://github.com/madinabeip/Mecatronica-2023-2024/wiki/First-post:-20%E2%80%9009%E2%80%902023)
