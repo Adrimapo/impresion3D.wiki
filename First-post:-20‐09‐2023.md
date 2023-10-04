@@ -1,4 +1,4 @@
-# First post: 20-09-2023
+# First post
 In this wiki, we will upload everything we learn in the [Mechatronics subject](https://github.com/myTeachingURJC/Mecatronica/wiki) of the Software **Robotics Engineering** degree. This entry belongs to [Practice 2](https://github.com/myTeachingURJC/Mecatronica/wiki/L2:-Markdown-y-Github-Wiki), which simply teaches us how to use Markdown markup language and create our own Wiki.
 
 ## Other formats
