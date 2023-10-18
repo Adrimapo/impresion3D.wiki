@@ -9,4 +9,14 @@ When designing the piece with measurements, it was done based on geometric calcu
 <img width=33% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/piezaFreeCAD.png" alt="explode">
 </div>
 
-## 3D impression
+## Atajos de teclado (Blender):
+* Rueda ratón: Girar
+* Shift + rueda: Zoom
+
+* 1: Front
+* 4: Back
+* 2: Top
+* 5: Bottom
+* 3: Right
+* 6: Left
+
