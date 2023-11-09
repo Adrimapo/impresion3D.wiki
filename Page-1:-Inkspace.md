@@ -1,9 +1,9 @@
 
 
-## First contact (September)
-We began to modify nodes for circles to achieve shapes like a Pac-Man or arcs. Later, we conducted tests with the creation of nodes to generate various shapes. Subsequently, we performed several boolean operations to trim or join shapes, thus creating the moon. Finally, we learned to use strokes to draw shapes or trace them.
+## Primer contacto
+Comenzamos a modificar nodos para círculos con el fin de lograr formas como las de un Pac-Man o arcos. Posteriormente, realizamos pruebas con la creación de nodos para generar diversas formas. Después, llevamos a cabo varias operaciones booleanas para recortar o unir formas, creando así la luna. Finalmente, aprendimos a utilizar trazos para dibujar formas o contornos.
 
-We created a small childlike drawing by combining all these techniques, and we also made a small chain of links for practice:
+Creamos un pequeño dibujo infantil combinando todas estas técnicas, y también hicimos una pequeña cadena de eslabones para practicar:
 
 ---
 
@@ -13,7 +13,7 @@ We created a small childlike drawing by combining all these techniques, and we a
 
 ---
 
-Additionally, the grid was also configured to use it as a guide.
+Adicionalmente, la cuadrícula también se configuró para utilizarla como guía.
 
 <div align="center">
 <img width=30% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-page1-inkspace/gridConfig.png" alt="explode"></a>
@@ -22,7 +22,7 @@ Additionally, the grid was also configured to use it as a guide.
 
 ---
 
-Instead of doing the tracing challenge with a Pikachu or a Pepper, it was done with a Charmander. The strokes were grouped into several layers and folders to keep them well organized. This practice was useful for gaining experience in using this tool, and through node modification and trial and error, I achieved better proficiency in the program.
+En lugar de realizar el desafío de trazado con un Pikachu o una Pimienta, se hizo con un Charmander. Los trazos se agruparon en varias capas y carpetas para mantenerlos bien organizados. Esta práctica fue útil para ganar experiencia en el uso de esta herramienta, y a través de la modificación de nodos y la prueba y error, logré una mayor destreza en el programa.
 
 ---
 
