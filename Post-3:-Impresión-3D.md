@@ -1,6 +1,8 @@
 # Elegoo Neptune 4
 
-<!-- !!!! Imagen de la impresora -->
+<div align="center">
+<img width=60% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-page3/impresora.jpg" alt="explode"></a>
+</div>
 
 ## Índice
 * [Configurando la impresora](#configurando-la-impresora)
