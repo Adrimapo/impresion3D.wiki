@@ -21,7 +21,9 @@
 ## Configuración de la impresora:
 Como nuestro modelo de impresora [Elegoo Neptune 4](https://www.elegoo.com/en-es/products/elegoo-neptune-4-fdm-3d-printer) no estaba en la lista de configuraciones de Cura, así que tuve que añadir la impresora en la sección 'Custom FFF printer'. Los pasos los seguí del siguiente [tutorial](https://the3dprinterbee.com/elegoo-neptune-4-cura-settings/). Posteriormente se introdujeron los datos de la impresora y la configuración de los materiales que vamos a usar. Aunque más adelante se comprobarán las temperaturas de impresión idóneas, se usarán las que se especifican en la página, ya que deberían ser las óptimas para nuestro modelo de impresora.
 
-<!-- !!!! Captura configuración -->
+<div align="center">
+<img width=70% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag4/configImpresora.png" alt="explode"></a>
+</div>
 
 Aquí introduciremos datos como el área de impresión y la información del cabezal de impresión.
 
@@ -30,7 +32,6 @@ Aquí introduciremos datos como el área de impresión y la información del cab
 
 ## Menú izquierdo
 
-<!-- !!!!! Captura menú izquierdo -->
 Aquí encontraremos herramientas para mover, escalar y rotar nuestro modelo. En el caso de la herramienta de rotación, podemos seleccionar la cara del modelo que queremos alinear con la capa de impresión.
 
 ## Menú derecho
@@ -80,7 +81,10 @@ Opera de manera similar a las paredes. Se debe tener cuidado con las capas super
 ## Slicer
 Su función es laminar el modelo 3D y generar un documento de instrucciones para la impresora. Aquí podemos ver las capas interiores de nuestro modelo. Además, reproduce las instrucciones que se enviarán a la impresora.
 
-<!-- Imagen de una figura segmentada -->
+<div align="center">
+<img width=30% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag4/slicer.png" alt="explode"></a>
+</div>
+
 
 
 ## Formato de archivos
