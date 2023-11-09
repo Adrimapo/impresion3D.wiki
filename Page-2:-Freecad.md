@@ -1,7 +1,7 @@
-## Basic steps (October)
-First, we configured our FreeCAD environment. In my case, I set up the navigation to be similar to Blender, as I am familiar with the environment due to last year's modeling subject. We began with the combination of basic geometric shapes. For instance, the castle was created using boolean operations of union and cut. The ring was similarly made, and we also took the dimensions of a standard ring to create it to size.
+## Primeros pasos
+Primero, configuramos nuestro entorno en FreeCAD. En mi caso, ajusté la navegación para que fuera similar a Blender, ya que estoy familiarizado con el entorno debido a la asignatura de modelado del año pasado. Comenzamos con la combinación de formas geométricas básicas. Por ejemplo, el castillo se creó utilizando operaciones booleanas de unión y corte. El anillo se hizo de manera similar, y también tomamos las dimensiones de un anillo estándar para crearlo a medida.
 
-When designing the piece with measurements, it was done based on geometric calculations. The measurements were verified using the ruler tool, allowing for a more technical and practical way to learn how to create parts for robots or mechanisms.
+Al diseñar la pieza con medidas, se hizo en base a cálculos geométricos. Las medidas se verificaron utilizando la herramienta de regla, lo que permitió aprender de una manera más técnica y práctica cómo crear piezas para robots o mecanismos.
 
 <div align="center">
 <img width=33% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/anillo.png" alt="explode">
