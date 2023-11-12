@@ -2,8 +2,9 @@
 
 ## Índice
 * [Primeros pasos](#primeros-pasos)
-* [Tutorial free cad 1](#tutorial-free-cad-1)
-* [Tutorial free cad 2](#tutorial-free-cad-2)
+* [Tutorial freeCAD 1](#tutorial-freecad-1)
+* [Tutorial freeCAD 2](#tutorial-freecad-2)
+* [Atajos](#atajos)
 
 ---
 ---
@@ -25,7 +26,7 @@ Al diseñar la pieza con medidas, se hizo en base a cálculos geométricos. Las 
 ---
 
 
-## Tutorial free cad 1
+## Tutorial freeCAD 1
 Siguiendo la [lista de reproducción de YouTube](https://www.youtube.com/playlist?list=PLmnz0JqIMEzXThALT6gTUH1rlW1gS-GzU) para aprender en FreeCAD, se realizaron los siguientes ejercicios:
 
 * **Tutorial 9: Cilindros y Pacman**
@@ -161,4 +162,93 @@ Siguiendo la [lista de reproducción de YouTube](https://www.youtube.com/playlis
 ---
 ---
 
-## Tutorial free cad 2
+## Tutorial FreeCAD 2
+
+[Lista de reproducción](https://www.youtube.com/playlist?list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb)
+
+* **Tutorial 7: Alineación** 
+    Primero seleccionamos el objeto fijo y luego el que moveremos. Seleccionamos los puntos del objeto móvil en sentido horario y los de la base en sentido antihorario.
+
+---
+
+* **Tutorial 8: Creación a partir de aristas**
+    <div align="center">
+    <img width=35% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/aristas.png" alt="explode"></a>
+    </div>
+
+---
+
+* **Tutorial 10: Posicionamiento con Draft**
+    Forma sencilla de mover objetos a vértices con la herramienta Draft.
+
+---
+
+* **Tutorial 13: Plano de trabajo y rejilla**
+    Aprendemos a desplazar formas por el plano de trabajo y cómo cambiar el plano de trabajo.
+
+---
+
+* **Tutorial 15: Copiado y clonado:**
+    Hay varios tipos distintos de duplicado:
+    1. Duplicado de árbol de dependencias: Podremos cambiar partes del objeto.
+    2. Copia simple: Exactamente igual que el original sin dependencias, por ejemplo tornillos.
+    3. Clones: Dependen del árbol original, si modificamos el original, modificamos el clon.
+
+---
+
+* **Tutorial 16: Rotando piezas:**
+    Seleccionamos el centro de rotación, el vértice de referencia y, por último, el ángulo.
+
+---
+
+* **Tutorial 17: Multilíneas:**
+    Se presenta una forma bastante interesante para presentar la documentación.
+
+---
+
+* **Tutorial 19: Restricción de pertenencia a plano**
+    Útil para trazar rectas perpendiculares al plano o mover elementos por el plano.
+
+---
+
+* **Tutorial 22: Cotización**
+    También es muy útil para la documentación.
+
+--- 
+
+* **Tutorial 28: Miscelánea en modo Draft:**
+    - Offset
+    - Proyección 
+    - Draft a sketch
+    - Sketch a draft
+
+---
+
+* **Tutorial 29: Agrupación**
+    Primero asegurarse de hacer copias simples de cada fuente, click derecho, make compound y una vez tengamos el compuesto podemos hacer una copia simple para tener nuestra pieza simplificada.
+
+---
+
+* **Tutorial 31: Haciendo engranajes:**
+    2 engranajes tienen que tener el mismo módulo y mismo ángulo de presión, pero pueden tener distintos dientes.
+
+
+    <div align="center">
+    <img width=35% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/engranaje.png" alt="explode"></a>
+    </div>
+
+---
+
+* **Tutorial 32: Biblioteca de piezas de FreeCAD:**
+    [Repositorio github](https://github.com/FreeCAD/FreeCAD-library)
+
+---
+---
+
+## Atajos
+* G + R: Desactivar/activar grid
+* Al tirar líneas
+    - Shif: Restricción en el eje que nos movamos
+    - X,Y,Z: Restricción de su respectivo plano
+    - L (Lock): Fijamos el ángulo
+
