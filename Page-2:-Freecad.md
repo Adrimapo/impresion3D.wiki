@@ -155,7 +155,7 @@ Siguiendo la [lista de reproducción de YouTube](https://www.youtube.com/playlis
 * **Tutorial 37: "Drawing"** para generar planos 2D. A la hora de utilizarlo en la nueva versión, "Drawing" está obsoleto y se utilizó "TechDraw".
 
 <div align="center">
-<img width=40% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/planos.png" alt="explode"></a>
+<img width=70% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/planos.png" alt="explode"></a>
 </div>
 
 ---
