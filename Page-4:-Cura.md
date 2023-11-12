@@ -1,6 +1,6 @@
 # Cura
 
-## Index
+## Índice
 * [Configuración de la impresora](#configuración-de-la-impresora)
 * [Menú izquierdo](#menú-izquierdo)
 * [Menú derecho](#menú-derecho)
