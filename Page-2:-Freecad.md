@@ -71,7 +71,7 @@ Siguiendo la [lista de reproducción de YouTube](https://www.youtube.com/playlis
 
 ---
 
-* **Tutorial 21: Arcos** (Primero se creó el perfil de la pieza en XZ y posteriormente se hicieron los taladros con croquis y la herramienta de vaciado).
+* **Tutorial 21: Arcos** Primero se creó el perfil de la pieza en XZ y posteriormente se hicieron los taladros con croquis y la herramienta de vaciado.
 
 <div align="center">
 <img width=35% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/piezaArcos.png" alt="explode"></a>
@@ -121,10 +121,6 @@ Siguiendo la [lista de reproducción de YouTube](https://www.youtube.com/playlis
 
 
 * **Tutorial 30: Repeticiones y bocetos.** Podemos utilizar esta herramienta parecida a los arrays.
-
-<div align="center">
-<img width=40% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/resumenRestricciones.png" alt="explode"></a>
-</div>
 
 <div align="center">
 <img width=70% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/restricciones.png" alt="explode"></a>
