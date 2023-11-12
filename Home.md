@@ -1,3 +1,3 @@
 Esta wiki es de la asignatura mecatrónica del grado de Ingeniería Robótica Software de la Universidad Rey Juan Carlos.
 
-El proyecto desarrollado en esta asgnatura está en el siguiente [repositorio](https://github.com/madinabeip/Mecatronica-proyecto).
+El proyecto desarrollado en esta asignatura está en el siguiente [repositorio](https://github.com/madinabeip/Mecatronica-proyecto).
