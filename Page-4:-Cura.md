@@ -87,7 +87,8 @@ Su función es laminar el modelo 3D y generar un documento de instrucciones para
 <img width=30% src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag4/slicer.png" alt="explode"></a>
 </div>
 
-
+---
+---
 
 ## Formato de archivos
 Los modelos .stl son los que modificaremos, y los archivos .gcode son los que imprimiraremos.
