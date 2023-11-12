@@ -15,9 +15,9 @@ Primero, configuramos nuestro entorno en FreeCAD. En mi caso, ajusté la navegac
 Al diseñar la pieza con medidas, se hizo en base a cálculos geométricos. Las medidas se verificaron utilizando la herramienta de regla, lo que permitió aprender de una manera más técnica y práctica cómo crear piezas para robots o mecanismos.
 
 <div align="center">
-<img height=300px src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/anillo.png" alt="explode">
-<img height=300px src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/castillo.png" alt="explode">
-<img height=300px src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/piezaFreeCAD.png" alt="explode">
+<img height=200px src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/anillo.png" alt="explode">
+<img height=200px src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/castillo.png" alt="explode">
+<img height=200px src="https://github.com/madinabeip/Mecatronica-2023-2024/blob/main/wiki/fig-pag2-FreeCAD/piezaFreeCAD.png" alt="explode">
 </div>
 
 
