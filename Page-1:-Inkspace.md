@@ -5,6 +5,9 @@
 * [Png a svg](#png-a-svg)
 * [Links](#links)
 
+---
+---
+
 ## Primer contacto
 Comenzamos a modificar nodos para círculos con el fin de lograr formas como las de un Pac-Man o arcos. Posteriormente, realizamos pruebas con la creación de nodos para generar diversas formas. Después, llevamos a cabo varias operaciones booleanas para recortar o unir formas, creando así la luna. Finalmente, aprendimos a utilizar trazos para dibujar formas o contornos.
 
