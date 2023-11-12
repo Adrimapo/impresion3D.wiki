@@ -17,6 +17,8 @@
 * [Formato de archivos](#formato-de-archivos)
 * [Links útiles](#links-útiles)
 
+---
+---
 
 ## Configuración de la impresora:
 Como nuestro modelo de impresora [Elegoo Neptune 4](https://www.elegoo.com/en-es/products/elegoo-neptune-4-fdm-3d-printer) no estaba en la lista de configuraciones de Cura, así que tuve que añadir la impresora en la sección 'Custom FFF printer'. Los pasos los seguí del siguiente [tutorial](https://the3dprinterbee.com/elegoo-neptune-4-cura-settings/). Posteriormente se introdujeron los datos de la impresora y la configuración de los materiales que vamos a usar. Aunque más adelante se comprobarán las temperaturas de impresión idóneas, se usarán las que se especifican en la página, ya que deberían ser las óptimas para nuestro modelo de impresora.
