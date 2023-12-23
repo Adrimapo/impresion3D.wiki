@@ -8,7 +8,6 @@
 * [Configurando la impresora](#configurando-la-impresora)
     * [Configuración del material](#configuración-del-material)
     * [Configuración general](#configuración-general)
-* [Calibración](#calibración)
 * [Mantenimiento](#mantenimiento)
 * [Materiales](#materiales)
 * [Definiciones](#definiciones)
@@ -65,17 +64,6 @@ Información extraída de: [the3dprinterbee](https://the3dprinterbee.com/elegoo-
 * Velocidad de impresión: 50% de la normal
 * Flujo de material: Ajustar al 100-110%
 
----
----
-
-## Calibración
-### Nivelación de la cama
-
-
-### Temperaturas ideales
-
-
-### Calibración del flujo de material (Prueba del cubo)
 
 ---
 ---
