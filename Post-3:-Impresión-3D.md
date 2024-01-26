@@ -72,6 +72,15 @@ Información extraída de: [the3dprinterbee](https://the3dprinterbee.com/elegoo-
 ### Limpieza de cama metálica
 El método más utilizado para limpiar camas metálicas es calentar la cama a 10 ºC más de la temperatura del material utilizado, con un trapo quitar los restos y limpiar con alcohol después cuando se enfríe.
 
+
+---
+---
+## Impresión de TPU transparente
+Al adquirir este material, enfrenté serios problemas al imprimirlo, ya que el filamento se atascaba constantemente. Después de investigar en varios lugares y realizar diversas comprobaciones, como cambiar la boquilla de extrusión, descubrí que este material presenta dificultades significativas con las retracciones.
+
+Al analizar el filamento, se determinó que el problema surgía cuando el plástico se endurecía o se realizaba una retracción, lo que provocaba que el material se deformara, impidiendo su paso a través de la boquilla de extrusión. Ajustando adecuadamente las temperaturas, la velocidad de impresión, los ventiladores y eliminando por completo las retracciones, logré imprimir este material de manera satisfactoria.
+
+
 ---
 ---
 
