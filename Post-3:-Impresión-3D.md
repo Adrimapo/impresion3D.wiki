@@ -9,6 +9,7 @@
     * [Configuración del material](#configuración-del-material)
     * [Configuración general](#configuración-general)
 * [Mantenimiento](#mantenimiento)
+* [TPU transparente](#tpu-transparente)
 * [Materiales](#materiales)
 * [Definiciones](#definiciones)
 
@@ -75,7 +76,7 @@ El método más utilizado para limpiar camas metálicas es calentar la cama a 10
 
 ---
 ---
-## Impresión de TPU transparente
+## TPU transparente
 Al adquirir este material, enfrenté serios problemas al imprimirlo, ya que el filamento se atascaba constantemente. Después de investigar en varios lugares y realizar diversas comprobaciones, como cambiar la boquilla de extrusión, descubrí que este material presenta dificultades significativas con las retracciones.
 
 Al analizar el filamento, se determinó que el problema surgía cuando el plástico se endurecía o se realizaba una retracción, lo que provocaba que el material se deformara, impidiendo su paso a través de la boquilla de extrusión. Ajustando adecuadamente las temperaturas, la velocidad de impresión, los ventiladores y eliminando por completo las retracciones, logré imprimir este material de manera satisfactoria.
