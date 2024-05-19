@@ -76,6 +76,7 @@ Opera de manera similar a las paredes. Se debe tener cuidado con las capas super
 ### Modos especiales
 * Secuencia de impresión: Permite cambiar la secuencia al imprimir varias piezas.
 * Espiralizar contorno: La trayectoria será en forma de espiral para dibujar la pieza.
+* Fuzzy Skin: Deja un acabado difuminado en vez del típico por líneas
 
 ---
 ---
