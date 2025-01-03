@@ -1,2 +1,2 @@
 
-El proyecto desarrollado en esta asignatura está en el siguiente [repositorio](https://github.com/madinabeip/Mecatronica-proyecto) y se explica en la siguiente [wiki](https://github.com/madinabeip/Mecatronica-proyecto/wiki).
+Esta [wiki](https://github.com/Adrimapo/impresion3D). comenzó como un proyecto desarrollado en el marco de una asignatura con el siguiente proyecto [taykon](hhttps://github.com/Adrimapo/taykon) y luego evolucionó hacia un cuaderno personal donde se recopila, de forma pública, todo lo aprendido sobre impresión 3D, con la intención de servir como guía introductoria para quienes deseen adentrarse en este mundo.
