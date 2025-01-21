@@ -1,4 +1,4 @@
-Just like in many areas, artificial intelligence is advancing in the generation of 3D models, enabling faster, more precise, and creative designs. For this reason, I would like to create this page dedicated to artificial intelligence applied to the world of 3D modeling.
+Al igual que en muchas áreas, la inteligencia artificial está avanzando en la generación de modelos 3D, lo que permite diseños más rápidos, precisos y creativos. Por esta razón, me gustaría crear esta página dedicada a la inteligencia artificial aplicada al mundo del modelado 3D.
 
 # [Rodin](https://hyper3d.ai/)
 
@@ -6,9 +6,7 @@ Just like in many areas, artificial intelligence is advancing in the generation 
   <img src="https://github.com/user-attachments/assets/b93865fa-4aca-4d0d-b276-2a0f15198e52" alt="Centered Image">
 </p>
 
-
-
-Rodin is an AI-powered tool designed to simplify and accelerate 3D modeling. By leveraging advanced algorithms, it can generate, refine, and customize 3D assets based on user inputs.
+Rodin es una herramienta impulsada por inteligencia artificial diseñada para simplificar y acelerar el modelado 3D. Al aprovechar algoritmos avanzados, puede generar, perfeccionar y personalizar activos 3D basados en las entradas del usuario.
 
 # [Meshy Ai](https://www.meshy.ai/)
 
@@ -16,7 +14,7 @@ Rodin is an AI-powered tool designed to simplify and accelerate 3D modeling. By 
   <img src="https://github.com/user-attachments/assets/84cd7778-9a35-4909-ac81-5b0dcb9d734d" alt="Centered Image">
 </p>
 
-Meshy AI is an innovative platform that leverages artificial intelligence to streamline 3D modeling workflows.
+Meshy AI es una plataforma innovadora que aprovecha la inteligencia artificial para agilizar los flujos de trabajo en el modelado 3D.
 
 # [Edify 3D](https://build.nvidia.com/shutterstock/edify-3d)
 
@@ -25,5 +23,4 @@ Meshy AI is an innovative platform that leverages artificial intelligence to str
 </p>
 
 
-Edify 3D is an AI-powered platform designed to simplify and enhance 3D modeling and design. It provides tools for automating complex processes, generating high-quality 3D assets, and refining models for applications in architecture, engineering, and creative industries.
-
+Edify 3D es una plataforma impulsada por inteligencia artificial diseñada para simplificar y mejorar el modelado y diseño 3D. Proporciona herramientas para automatizar procesos complejos, generar activos 3D.
