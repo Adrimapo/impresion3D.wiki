@@ -6,3 +6,4 @@
 * [Post 3: Impresión 3D](https://github.com/madinabeip/Mecatronica-2023-2024/wiki/Post-3:-Impresi%C3%B3n-3D)
 * [Post 4: Cura](https://github.com/madinabeip/Mecatronica-2023-2024/wiki/Page-4:-Cura)
 * [Post 5: Blender](https://github.com/madinabeip/Mecatronica-2023-2024/wiki/Post-5:-Blender)
+* [Post 6: 3D IAs](https://github.com/Adrimapo/impresion3D/wiki/Post-6:-3D-IAs)
