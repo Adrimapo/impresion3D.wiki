@@ -7,3 +7,4 @@
 * [Post 4: Cura](https://github.com/madinabeip/Mecatronica-2023-2024/wiki/Page-4:-Cura)
 * [Post 5: Blender](https://github.com/madinabeip/Mecatronica-2023-2024/wiki/Post-5:-Blender)
 * [Post 6: 3D IAs](https://github.com/Adrimapo/impresion3D/wiki/Post-6:-3D-IAs)
+* [Post 7: Arte aplicado al diseño 3D](https://github.com/Adrimapo/impresion3D/wiki/Post-7:-Arte-aplicado-al-dise%C3%B1o-3D)
